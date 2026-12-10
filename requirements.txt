@@ -1,0 +1,5 @@
+langchain==1.5.3
+langchain-anthropic==1.9.0
+deepeval==4.3.7
+anthropic==2.19.0
+python-dotenv==1.2.4
