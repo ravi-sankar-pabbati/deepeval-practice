@@ -212,6 +212,23 @@ The most useful fields in the JSON:
 | `testCases[].metricsData[].reason` | **Why** the judge gave that score. Start here when debugging. |
 | `testCases[].metricsData[].error` | Set if the metric itself failed to run |
 
+### HTML report
+
+For an easier view, turn the latest results into a web page:
+
+```bash
+python report.py
+```
+
+It writes `eval_results/report.html` and opens it in your browser. No account is needed and nothing is uploaded.
+
+![HTML report showing a 100% pass rate and the details of one test case](images/html-report.png)
+
+- The summary at the top shows the pass rate and the number of passed and failed cases.
+- Click a test case to see the question, the answer, the tools called and each metric's score and reason.
+- Failed cases are listed first and start expanded.
+- ▲ or ▼ marks a score that changed since the previous run.
+
 ## 8. The Claude Code feedback loop
 
 [CLAUDE.md](../CLAUDE.md) holds instructions that Claude Code reads automatically in this project. Open Claude Code in the project folder and type:
