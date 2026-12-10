@@ -75,10 +75,16 @@ source .venv/bin/activate
 
 ### Configure
 
-Create a file named `.env` in the project root:
+Copy the example file, then open `.env` and replace the placeholder with your own API key:
 
 ```bash
-ANTHROPIC_API_KEY=your-key-here
+cp .env.example .env
+```
+
+[.env.example](../.env.example) contains these settings:
+
+```bash
+ANTHROPIC_API_KEY=your-anthropic-api-key-here
 DEEPEVAL_RESULTS_FOLDER=eval_results
 DEEPEVAL_TELEMETRY_OPT_OUT=1
 ```
@@ -89,7 +95,7 @@ DEEPEVAL_TELEMETRY_OPT_OUT=1
 | `DEEPEVAL_RESULTS_FOLDER` | Saves each run as a JSON file in this folder |
 | `DEEPEVAL_TELEMETRY_OPT_OUT` | Turns off DeepEval's usage telemetry |
 
-`.env` is listed in `.gitignore`. Never commit it.
+`.env` is listed in `.gitignore`. Never commit it, and never put a real key in `.env.example`, which is committed.
 
 ## 3. Project structure
 

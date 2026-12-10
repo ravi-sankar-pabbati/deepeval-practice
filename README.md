@@ -11,9 +11,10 @@ A small LangChain support agent, evaluated locally with DeepEval.
 
 ## Setup
 
-Put your Anthropic API key in `.env`, then:
+Copy the example settings file, then open `.env` and add your Anthropic API key:
 
 ```bash
+cp .env.example .env
 source .venv/bin/activate
 ```
 
